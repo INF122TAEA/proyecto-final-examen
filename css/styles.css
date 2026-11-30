@@ -1,0 +1,109 @@
+@import url('https://googleapis.com');
+
+:root {
+  --primary-color: #1b365d;
+  --accent-color: #d4af37;
+  --bg-light: #f8f9fa;
+  --text-dark: #212529;
+  --card-bg: #ffffff;
+  --transition-speed: 0.3s;
+}
+
+[data-theme="dark"] {
+  --primary-color: #0f213a;
+  --bg-light: #121212;
+  --text-dark: #f1f1f1;
+  --card-bg: #1e1e1e;
+}
+
+body {
+  font-family: 'Open Sans', sans-serif;
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  transition: background-color var(--transition-speed), color var(--transition-speed);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+h1, h2, h3, h4, .navbar-brand {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+}
+
+.navbar-custom {
+  background-color: var(--primary-color);
+}
+
+.navbar-brand span {
+  color: var(--accent-color);
+}
+
+.btn-gold {
+  background-color: var(--accent-color);
+  color: #1b365d;
+  font-weight: 600;
+  border: none;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.btn-gold:hover {
+  background-color: #bfa030;
+  color: #1b365d;
+  transform: translateY(-2px);
+}
+
+.carousel-item img {
+  height: 75vh;
+  object-fit: cover;
+  filter: brightness(0.6);
+}
+
+.carousel-caption {
+  bottom: 22%;
+}
+
+.property-card {
+  background-color: var(--card-bg);
+  color: var(--text-dark);
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: transform var(--transition-speed), box-shadow var(--transition-speed);
+}
+
+.property-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.property-card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+.badge-price {
+  background-color: var(--primary-color);
+  color: var(--accent-color);
+  font-size: 0.95rem;
+  padding: 6px 12px;
+}
+
+footer {
+  background-color: var(--primary-color);
+  color: #ffffff;
+}
+
+@media (max-width: 768px) {
+  .carousel-item img {
+    height: 55vh;
+  }
+  .carousel-caption h1, .carousel-caption h2 {
+    font-size: 1.5rem;
+  }
+}
